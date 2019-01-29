@@ -1,4 +1,6 @@
 ### Welcome to the SOA2019_Group4 wiki!
+สารบัญ
+* [Refix](https://github.com/Meenkonlapat/SOA2019_Group4/wiki/Refix)
 
 สมาชิกในกลุ่ม
 1. [กลพัฒน์ ทอนโพธิ์ 59070007](https://github.com/Meenkonlapat)
