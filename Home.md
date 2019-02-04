@@ -1,5 +1,5 @@
 ### Welcome to the SOA2019_Group4 wiki!
-สารบัญ
+รายละเอียดโครงการ
 * [Refix](https://github.com/Meenkonlapat/SOA2019_Group4/wiki/Refix)
 
 flow ของระบบ
