@@ -1,7 +1,7 @@
 **แจ้งซ่อม**
 
 —> คลิกเลือกหมวดหมู่ที่ต้องการ
-![](https://drive.google.com/drive/folders/1FGaVpJ51m7I06Soq4GO02aOF2D5UMf6Y)
+![](https://drive.google.com/open?id=1GyB-4FkIogvxlNpWTPZ2MdFNopiP_-nZ)
 
 —> คลิกเลือกบริษัทที่ต้องการ
 
