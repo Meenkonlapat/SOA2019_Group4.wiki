@@ -1,8 +1,26 @@
 ``**แจ้งซ่อม**
 
 ![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/flow%201.jpg)
-
-
+### Description
+ลูกค้าชื่อนายบอย เข้าไปหน้าเว็บ แล้วกดเลือกหมวดหมู่ จากนั้นพอเลือกหมดหมู่เสร็จ ก็จะมีรายชื่อบริษัทขึ้นมา แล้วก็เลือกบริษัทที่ต้องการ หลังจากเลือกบริษัทที่ต้องการแล้ว ก็กรอกข้อมมูลและปัญหาเพื่อทำการแจ้งซ่อม พอกรอกเสร็จก็กดปุ่มคอนเฟริม 
+***
+### Detailed Actions 
+***
+♦ Action : Choose Category
+  * Descriptive
+     * `Input` : text(ชื่อ,นามสกุล,ปัญหา,อื่นๆ) 
+     *  `Output` : ข้อมูลที่กรอก
+***
+♦ Action : Choose Company
+* Descriptive
+     * `Input` : text(ชื่อ,นามสกุล,ปัญหา,อื่นๆ) 
+     *  `Output` : ข้อมูลที่กรอก
+***
+♦ Action : Choose Select
+* Descriptive
+     * `Input` : คลิกเลือกหมวดหมู่ 
+     *  `Output` : บริษัทของหมวดหมู่นั้นๆ 
+***
 —> คลิกเลือกหมวดหมู่ที่ต้องการ
 
 ![](https://lh3.googleusercontent.com/QLqT7jdgPOoNtK8m0DPRSbkZZkXgsOrabWL_Vd9xptmarPvLXYhJJoe4MI2pbqJs14uOfGH0R-6ozlpvZord_daXCJG0djwHuiTP2z08KLePhr6GnrAG0ex_U-D1GXhGLt5NZB8jR-8dM03aqRCP952TJaTq5ZxC5bFdLbA7MfO6pnkDGl90hujg8KBr2G4YH1dtHz_VU_ieO1ObRGocOyVuDh1mYShYwVzhx2KqqI8vCgyR91JbeNSnjDGM1BGgpveR--YJQvClzgcp86dbQL1cYKjcMruA5-jfT8-rJ7ROXNO7MhezthJHdEVOnMGpqYGyAk1Evz9PgTYUkGDZV3uJyUhzIKPvRqDegcTRozdUWYpGP2sApNDtVcyD0MkPMtHA7Q23z9H-RFWGJqWUvQLp8Ne9kikUG9Dqnkalv4bVREf5ws2Fin4mtq_suRmwrpv2BpcCQ4E_09OPcl-ajYyPl2B9bJ8Cap8FYOUeADc49U01C-i2Zxvle0afzsx6HeYN8FXHsqJ4WdoVxIoMHO8wKT5vJ6z-2GKrsDaQ_r2aV4pZtlgDzSPh9OP2uPNsdAPIUgvswgZZDa4860YQYgNiR9aoKTCl9RluficRcguUtUkr7vcXK9PJ8M-SNv-3Vej2kXV-3g9CD6emAR7m6FopORHrCe8=w1599-h789-no)
@@ -36,3 +54,6 @@
 </tr>
 
 </table>
+
+***
+
