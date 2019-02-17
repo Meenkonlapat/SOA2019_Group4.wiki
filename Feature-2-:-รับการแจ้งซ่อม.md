@@ -1,7 +1,26 @@
 **รับการแจ้งซ่อม**
 
 ![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/flow2%20(1).jpg)
-
+### Description
+นายช่างเข้าเว็บมา เจอรายการการแจ้งซ่อม แล้วคลิกเลือกรายการที่มีการแจ้งซ่อมเข้ามา แล้วจะเห็น รายละเอียดการแจ้งซ่อม เลือกตกลงเพื่อรับซ่อม
+***
+### Detailed Actions 
+***
+♦ Action : Choose Request
+  * Descriptive
+     * `Input` : คลิกเลือกรายการแจ้งซ่อม 
+     *  `Output` : รายละเอียดของรายการแจ้งซ่อม  
+***
+♦ Action : Choose Confirm
+* Descriptive
+     * `Input` : คลิกตกลง 
+     *  `Output` : สถานะว่ารับทำ
+***
+♦ Action : Choose Contact
+* Descriptive
+     * `Input` : คลิกเลือกดูข้อมูลการติดต่อ 
+     *  `Output` : ข้อมูลการติดต่อ
+***
 —> คลิกเลือกการแจ้งซ่อมจากรายการ
 
 ![](https://lh3.googleusercontent.com/JZjohuc_K5KWzVI8XHm_FjrYxdu6-clRa3UHTB3eLVhxTNW1tYJCWa1XOYvk8xKYCuCGZco_TZshPdzC8XCv0PUMjKoy-oE_Fn_NCEm-46c5tjwKgM3UHSaw3JH7yhoJ9GVu_5dtpMQUP-XXVjVgld1yyM2Zv85lyJSI-CrWyPxP_y3ZhhOK27fif6hA1hy3LkYFnEplgCAsway1FBJWB8HLEAUY88_wHnYZ5lSTR1OuUPhmlPP-7f3Bg8HDC8uwLRyYL1svEj5Guk1EgrIgFI1jqfhxNQe5K4e9n72sj6HmHLlaMSEaHL88YNSx85JUlWTLcYFLypitNi3Lra0PgQUCHNUAcrFqSDaRTjX0nQveBiVfaCKzAF3iarW3jQjRwFE0zlGKpQclBCD-vmD7PFlTd-UCbS3OfFDYUnsPxdGYzSZO-sFcj7KQpm4QvTqQ24mCV7MtgSxtbrsBneA7lj9j6fDhbfiT-k1d2OgqcKgL-PlDZNPwiMVPjyP7OZ8l9vDjiCVcDN7Oo7PEZQot7YpfR6GBZJl3vBaLG6Ypq3bYvO64w6KVVVmGfJvrISf3IH3_gdXo9N1FL5C5iHJEdR8rxy6Yt8S1kZSxhw2fO9VHRWKA5fssxivswMFElsXnPKJr0U609vsfrCCvQlKyNSAE=w1599-h776-no)
