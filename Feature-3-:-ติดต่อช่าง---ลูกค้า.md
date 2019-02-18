@@ -8,19 +8,28 @@
 ### Detailed Actions 
 ***
 ♦ Action : Choose company
-  * Descriptive
-     * `Input` : -
-     *  `Output` : -
+* Descriptive
+     * `Input` : คลิกเลือกบริษัท 
+     *  `Output` : หน้ารายละเอียดบริษัท
+* Technical
+     * `response success` : รายละเอียดของบริษัทที่เลือก
+     * `response fail` : error message "can't get company information"
 ***
 ♦ Action : Choose contact
 * Descriptive
-     * `Input` : -
-     *  `Output` : -
+     * `Input` : คลิกติดต่อ
+     *  `Output` : ช่องแชทติดต่อ
+* Technical
+     * `response success` : message "contact success"
+     * `response fail` : error message "contact fail"
 ***
 ♦ Action : Choose select
 * Descriptive
-     * `Input` : -
-     *  `Output` : -
+     * `Input` : คลิกยืนยันเลือกบริษัท
+     *  `Output` : ฟอร์มกรอกข้อมูลสำหรับการแจ้งซ่อม
+* Technical
+     * `response success` : แบบฟอร์มที่ต้องกรอก
+     * `response fail` : error message "can't get form information"
 ***
 
 —> คลิกเลือกการแจ้งซ่อมที่ต้องการ
