@@ -10,16 +10,25 @@
   * Descriptive
      * `Input` : text(ชื่อ,นามสกุล,ปัญหา,อื่นๆ) 
      *  `Output` : ข้อมูลที่กรอก
+  * Technical
+     * `response success` : รายชื่อบริษัทในหมวดหมู่ที่เลือก
+     * `response fail` : error message "can't get catagory information"
 ***
 ♦ Action : Choose Company
 * Descriptive
      * `Input` : text(ชื่อ,นามสกุล,ปัญหา,อื่นๆ) 
      *  `Output` : ข้อมูลที่กรอก
+* Technical
+     * `response success` : รายละเอียดของบริษัทที่เลือก
+     * `response fail` : error message "can't get company information"
 ***
 ♦ Action : Choose Select
 * Descriptive
-     * `Input` : คลิกเลือกหมวดหมู่ 
-     *  `Output` : บริษัทของหมวดหมู่นั้นๆ 
+     * `Input` : คลิกยืนยันเลือกบริษัท
+     *  `Output` : ฟอร์มกรอกข้อมูลสำหรับการแจ้งซ่อม
+* Technical
+     * `response success` : แบบฟอร์มที่ต้องกรอก
+     * `response fail` : error message "can't get form information"
 ***
 —> คลิกเลือกหมวดหมู่ที่ต้องการ
 
