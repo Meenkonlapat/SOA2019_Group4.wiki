@@ -8,16 +8,16 @@
 ***
 ♦ Action : Choose Category
   * Descriptive
-     * `Input` : text(ชื่อ,นามสกุล,ปัญหา,อื่นๆ) 
-     *  `Output` : ข้อมูลที่กรอก
+     * `Input` : คลิกเลือกหมวดหมู่ 
+     *  `Output` : หน้าเลือกบริษัท
   * Technical
      * `response success` : รายชื่อบริษัทในหมวดหมู่ที่เลือก
      * `response fail` : error message "can't get catagory information"
 ***
 ♦ Action : Choose Company
 * Descriptive
-     * `Input` : text(ชื่อ,นามสกุล,ปัญหา,อื่นๆ) 
-     *  `Output` : ข้อมูลที่กรอก
+     * `Input` : คลิกเลือกบริษัท 
+     *  `Output` : หน้ารายละเอียดบริษัท
 * Technical
      * `response success` : รายละเอียดของบริษัทที่เลือก
      * `response fail` : error message "can't get company information"
