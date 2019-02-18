@@ -9,17 +9,26 @@
 ♦ Action : Choose Request
   * Descriptive
      * `Input` : คลิกเลือกรายการแจ้งซ่อม 
-     *  `Output` : รายละเอียดของรายการแจ้งซ่อม  
+     *  `Output` : รายละเอียดของการแจ้งซ่อม  
+  * Technical
+     * `response success` : รายละเอียดของการแจ้งซ่อม
+     * `response fail` : error message "can't get request information"
 ***
 ♦ Action : Choose Confirm
 * Descriptive
      * `Input` : คลิกตกลง 
      *  `Output` : สถานะว่ารับทำ
+* Technical
+     * `response success` : message "confirm job success"
+     * `response fail` : error message "confirm job failed"
 ***
 ♦ Action : Choose Contact
 * Descriptive
      * `Input` : คลิกเลือกดูข้อมูลการติดต่อ 
      *  `Output` : ข้อมูลการติดต่อ
+* Technical
+     * `response success` : ข้อมูลการติดต่อ
+     * `response fail` : error message "can't get contact information"
 ***
 —> คลิกเลือกการแจ้งซ่อมจากรายการ
 
