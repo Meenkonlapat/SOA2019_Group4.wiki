@@ -8,6 +8,9 @@
   * Descriptive
      * `Input` : text รายละเอียดใบเสร็จ 
      *  `Output` : รายละเอียดใบเสร็จ
+    * Technical
+     * `response success` : message "create bill success"
+     * `response fail` : error message "create bill failed"
 ***
 
 
