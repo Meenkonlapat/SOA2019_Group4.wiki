@@ -1,6 +1,6 @@
 **ติดต่อช่าง / ลูกค้า**
 
-![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/flow3.jpg)
+![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/flow3.jpg)
 
 ### Description
 หลังจากช่างหรือลูกค้าเห็นรายละเอียดและกดcontactเพื่อทำการติดต่อกัน
