@@ -1,6 +1,6 @@
-ออกใบเสร็จ
+**ออกใบเสร็จ**
 
-![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/flow%204.jpg)
+![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/flow%204.jpg)
 
 ### Detailed Actions 
 ***
