@@ -59,7 +59,7 @@
 </tr>
 
 <tr>
-<td>send request</td><td>POST /category/customerId/postId</td><td>request</td>
+<td>send request</td><td>POST /request/</td><td>request</td>
 </tr>
 
 </table>
