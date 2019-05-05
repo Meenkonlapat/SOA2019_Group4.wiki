@@ -51,11 +51,11 @@
 </tr>
 
 <tr>
-<td>get company information</td><td>GET /company/id</td><td>company</td>
+<td>get all company</td><td>GET /company</td><td>company</td>
 </tr>
 
 <tr>
-<td>get repair information</td><td>GET /company/id/category/</td><td>company</td>
+<td>get company information</td><td>GET /company/:id</td><td>company</td>
 </tr>
 
 <tr>
