@@ -49,11 +49,15 @@
 </tr>
 
 <tr>
-<td>get requests informaton</td><td>GET request/</td><td>request</td>
+<td>get requests informaton</td><td>GET request/:id</td><td>request</td>
 </tr>
 
 <tr>
-<td>accept request</td><td>PUT request/:id/</td><td>request</td>
+<td>update status</td><td>PUT request/:id/status</td><td>request</td>
+</tr>
+
+<tr>
+<td>add bill information</td><td>PUT request/:id/bill</td><td>request</td>
 </tr>
 
 </table>
