@@ -27,7 +27,11 @@
 </tr>
 
 <tr>
-<td>create bill</td><td>PUT bill/requestId/</td><td>bill</td>
+<td>update bill</td><td>PUT /:id/bill</td><td>request</td>
+</tr>
+
+<tr>
+<td>update request status</td><td>PUT /:id/status</td><td>request</td>
 </tr>
 
 </table>
