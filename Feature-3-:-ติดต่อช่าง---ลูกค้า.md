@@ -46,7 +46,15 @@
 </tr>
 
 <tr>
-<td>contact user</td><td>PUT /contact/userId/</td><td>contact</td>
+<td>get all contact</td><td>GET /</td><td>contact</td>
+</tr>
+
+<tr>
+<td>create new contact</td><td>POST /</td><td>contact</td>
+</tr>
+
+<tr>
+<td>update new chat message</td><td>PUT /?companyId&customerId</td><td>contact</td>
 </tr>
 
 </table>
