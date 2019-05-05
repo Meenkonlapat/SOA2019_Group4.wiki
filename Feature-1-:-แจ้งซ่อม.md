@@ -51,15 +51,15 @@
 </tr>
 
 <tr>
-<td>get all company</td><td>GET /company</td><td>company</td>
+<td>get all company</td><td>GET /</td><td>company</td>
 </tr>
 
 <tr>
-<td>get company information</td><td>GET /company/:id</td><td>company</td>
+<td>get company information</td><td>GET /:id</td><td>company</td>
 </tr>
 
 <tr>
-<td>send request</td><td>POST /request/</td><td>request</td>
+<td>send request</td><td>POST /</td><td>request</td>
 </tr>
 
 </table>
