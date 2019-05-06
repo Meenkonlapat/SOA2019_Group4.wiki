@@ -1,6 +1,6 @@
 **รับการแจ้งซ่อม**
 
-![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/flow2%20(1).jpg)
+![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/2.jpg)
 ### Description
 นายช่างเข้าเว็บมา เจอรายการการแจ้งซ่อม แล้วคลิกเลือกรายการที่มีการแจ้งซ่อมเข้ามา แล้วจะเห็น รายละเอียดการแจ้งซ่อม ไปติดต่อลูกค้าเพื่อตกลงจะรับซ่อม
 ***
