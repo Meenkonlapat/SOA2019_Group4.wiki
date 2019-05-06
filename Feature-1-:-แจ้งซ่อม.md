@@ -6,22 +6,50 @@
 ***
 ### Detailed Actions 
 ***
-♦ Action : Choose Company
-* Descriptive
-     * `Input` : คลิกเลือกบริษัท 
-     *  `Output` : หน้ารายละเอียดบริษัท
-* Technical
-     * `response success` : รายละเอียดของบริษัทที่เลือก
-     * `response fail` : error message "can't get company information"
-***
-♦ Action : Choose Select
-* Descriptive
-     * `Input` : คลิกยืนยันเลือกบริษัท
-     *  `Output` : ฟอร์มกรอกข้อมูลสำหรับการแจ้งซ่อม
-* Technical
-     * `response success` : แบบฟอร์มที่ต้องกรอก
-     * `response fail` : error message "can't get form information"
-***
+♦ Action : Get List Company
+
+* GET /
+
+**รูปแบบของ response**
+    
+    [{
+        companyId : String,
+        companyName : String,
+        companyDescription : String,
+        companyCategory : String,
+        companyAddress: String,
+        companyLogo: String,
+        companyPictures: []
+    }, ...]
+
+♦ Action : Get List Request
+
+* GET /
+
+**รูปแบบของ response**
+
+    [{
+        requestId: String,
+        customer: {
+            id : String,
+            name : String,
+            address : String
+        },
+        company:
+        {
+            id: String,
+            name: String,
+            address: String
+        },
+        status: String,
+        title: String,
+        description: String,
+        bill: [{
+            detail: String,
+            price: Number
+        }]
+    }, ...]
+
 —> คลิกเลือกหมวดหมู่ที่ต้องการ
 
 ![](https://lh3.googleusercontent.com/QLqT7jdgPOoNtK8m0DPRSbkZZkXgsOrabWL_Vd9xptmarPvLXYhJJoe4MI2pbqJs14uOfGH0R-6ozlpvZord_daXCJG0djwHuiTP2z08KLePhr6GnrAG0ex_U-D1GXhGLt5NZB8jR-8dM03aqRCP952TJaTq5ZxC5bFdLbA7MfO6pnkDGl90hujg8KBr2G4YH1dtHz_VU_ieO1ObRGocOyVuDh1mYShYwVzhx2KqqI8vCgyR91JbeNSnjDGM1BGgpveR--YJQvClzgcp86dbQL1cYKjcMruA5-jfT8-rJ7ROXNO7MhezthJHdEVOnMGpqYGyAk1Evz9PgTYUkGDZV3uJyUhzIKPvRqDegcTRozdUWYpGP2sApNDtVcyD0MkPMtHA7Q23z9H-RFWGJqWUvQLp8Ne9kikUG9Dqnkalv4bVREf5ws2Fin4mtq_suRmwrpv2BpcCQ4E_09OPcl-ajYyPl2B9bJ8Cap8FYOUeADc49U01C-i2Zxvle0afzsx6HeYN8FXHsqJ4WdoVxIoMHO8wKT5vJ6z-2GKrsDaQ_r2aV4pZtlgDzSPh9OP2uPNsdAPIUgvswgZZDa4860YQYgNiR9aoKTCl9RluficRcguUtUkr7vcXK9PJ8M-SNv-3Vej2kXV-3g9CD6emAR7m6FopORHrCe8=w1599-h789-no)
