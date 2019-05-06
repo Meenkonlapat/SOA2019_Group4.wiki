@@ -66,7 +66,19 @@
 
 —> เขียนใบเสร็จ ราคาค่าซ่อม
 
-![](https://lh3.googleusercontent.com/zZUHWJhE94n2m09lQ3hcFSqdaqgnnmWHW29zJOwtLMOF33h2k9Z2sjaEt-pox2NyCJQjmOcm7_E4pbH_jGnxT38SXIWDs4rDyMvSyBYwpoxmIqX3yw-toRFW-s9zQuwiIQxvR-FNFQHXYaDVbWyjdCgHd4Y-E2Zz13Z_RnJT6u8z1GiLTWDyy3pnvIUFjLlMQhNl-UM3PagWeWlrXPcyDHOwhUbCwE2FO4rihfrZcqkar403GRcfvwwmttpIF6a0jbMBzwpryopx5ZgGAbmCXoR3PqMPY_ed95FMqmB53hUsjkruo5wmvVFjVGjoPWcZ_jm8yDWQnG7ELERrjgGdXVo8bxxVAoUymC7_YUu_49xBYxur8UmAsLm5gbCu4kth-yMe3DRosZDJezlL9JCEfgaVbzxNKvXjIN-pHBMhcsTYv5nhO9apfEHQE1lhL6D21_cLiAgDcpu4IaH6rJ2PCAgyDvQlUuXq55JlUDxZLKHHgUr9a3bRuON-KH56d6L78p3xve-rrazeNxOJSYuO-uIML5gZJ0UTyt751qFoBo0LFhWAc5NfFRXi9ov3FVrWZfG7AK2Q19IaALBQ4d2RN3QryqvpuwiaqZx6t-stR6VKgyNkD7hLzejc9L5PHlUSifQ1XgAfBGerPnNZpGNZiVUL=w1599-h788-no)
+![](https://www.img.in.th/images/e8ceb9bb6b3e0f73c5794abe515ab333.png)
+
+—> คลิก "Confirm" 
+
+![](https://www.img.in.th/images/67a9958728bb7c9035240eff12358093.png)
+
+—> แสดงสถานะที่เปลี่ยนไป
+
+![](https://www.img.in.th/images/7efb6e3f6035ea8ce0fe84f4aa03408e.png)
+
+—> ลูกค้ากด Confirm
+
+![](https://www.img.in.th/images/62816e15e7d84c0eda422686b72a363b.png)
 
 ------------------------
 
