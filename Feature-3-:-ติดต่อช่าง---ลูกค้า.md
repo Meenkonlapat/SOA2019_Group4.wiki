@@ -7,29 +7,47 @@
 ***
 ### Detailed Actions 
 ***
-♦ Action : Choose company
-* Descriptive
-     * `Input` : คลิกเลือกบริษัท 
-     *  `Output` : หน้ารายละเอียดบริษัท
-* Technical
-     * `response success` : รายละเอียดของบริษัทที่เลือก
-     * `response fail` : error message "can't get company information"
-***
-♦ Action : Choose contact
-* Descriptive
-     * `Input` : คลิกติดต่อ
-     *  `Output` : ช่องแชทติดต่อ
-* Technical
-     * `response success` : message "contact success"
-     * `response fail` : error message "contact fail"
-***
-♦ Action : Choose select
-* Descriptive
-     * `Input` : คลิกยืนยันเลือกบริษัท
-     *  `Output` : ฟอร์มกรอกข้อมูลสำหรับการแจ้งซ่อม
-* Technical
-     * `response success` : แบบฟอร์มที่ต้องกรอก
-     * `response fail` : error message "can't get form information"
+
+♦ Action : Get Contact
+
+* GET /?companyId&customerId
+
+หา contact ที่ต้องการโดยใส่ query parameter ไปด้วย
+
+**รูปแบบของ response**
+
+    {
+        companyId: String,
+        companyName: String,
+        customerId: String,
+        customerName: String,
+        chat: [{
+            sender: String,
+            message: String,
+            date : Date
+        }]
+    }
+
+♦ Action : Update Chat
+
+* PUT /?companyId&customerId
+
+หา contact ที่ต้องการโดยใส่ query parameter ไปด้วย
+
+**รูปแบบของ response**
+
+    {
+        companyId: String,
+        companyName: String,
+        customerId: String,
+        customerName: String,
+        chat: [{
+            sender: String,
+            message: String,
+            date : Date
+        }]
+    }
+
 ***
 
 —> คลิกเลือกการแจ้งซ่อมที่ต้องการ
