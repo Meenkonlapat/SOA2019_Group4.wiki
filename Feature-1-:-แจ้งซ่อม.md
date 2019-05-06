@@ -78,9 +78,9 @@
         }]
     }
 
-—> คลิกเลือกหมวดหมู่ที่ต้องการ
+—> เลือกบริษัทที่ต้องการจะแจ้ง
 
-![](https://lh3.googleusercontent.com/QLqT7jdgPOoNtK8m0DPRSbkZZkXgsOrabWL_Vd9xptmarPvLXYhJJoe4MI2pbqJs14uOfGH0R-6ozlpvZord_daXCJG0djwHuiTP2z08KLePhr6GnrAG0ex_U-D1GXhGLt5NZB8jR-8dM03aqRCP952TJaTq5ZxC5bFdLbA7MfO6pnkDGl90hujg8KBr2G4YH1dtHz_VU_ieO1ObRGocOyVuDh1mYShYwVzhx2KqqI8vCgyR91JbeNSnjDGM1BGgpveR--YJQvClzgcp86dbQL1cYKjcMruA5-jfT8-rJ7ROXNO7MhezthJHdEVOnMGpqYGyAk1Evz9PgTYUkGDZV3uJyUhzIKPvRqDegcTRozdUWYpGP2sApNDtVcyD0MkPMtHA7Q23z9H-RFWGJqWUvQLp8Ne9kikUG9Dqnkalv4bVREf5ws2Fin4mtq_suRmwrpv2BpcCQ4E_09OPcl-ajYyPl2B9bJ8Cap8FYOUeADc49U01C-i2Zxvle0afzsx6HeYN8FXHsqJ4WdoVxIoMHO8wKT5vJ6z-2GKrsDaQ_r2aV4pZtlgDzSPh9OP2uPNsdAPIUgvswgZZDa4860YQYgNiR9aoKTCl9RluficRcguUtUkr7vcXK9PJ8M-SNv-3Vej2kXV-3g9CD6emAR7m6FopORHrCe8=w1599-h789-no)
+![]([url=https://www.img.live/image/7H3h3l][img]https://www.img.live/images/2019/05/06/162f33.png[/img][/url])
 ``
 —> คลิกเลือกบริษัทที่ต้องการ
 
