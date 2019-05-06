@@ -76,9 +76,18 @@
 
 ![](https://www.img.in.th/images/7efb6e3f6035ea8ce0fe84f4aa03408e.png)
 
-—> ลูกค้ากด Confirm
+—> ลูกค้าคลิก "Download"
+
+![](https://www.img.in.th/images/a87de0999a0df794a378a5ce833b7e05.png)
+
+—> ลูกค้าคลิก "Confirm"
 
 ![](https://www.img.in.th/images/62816e15e7d84c0eda422686b72a363b.png)
+
+—> แสดง "Bill" ที่ Download มา
+
+![](https://www.img.in.th/images/d053e4bc427820fdc85482e09ccccb29.png)
+
 
 ------------------------
 
