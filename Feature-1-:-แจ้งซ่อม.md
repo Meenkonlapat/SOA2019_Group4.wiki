@@ -92,7 +92,7 @@
 
 —> แสดงสถานะการแจ้งซ่อม
 
-![](https://www.img.live/images/2019/05/06/487370.png)
+![](https://www.img.live/images/2019/05/06/4b680f.png)
 
 -----------------------------
 <table>
