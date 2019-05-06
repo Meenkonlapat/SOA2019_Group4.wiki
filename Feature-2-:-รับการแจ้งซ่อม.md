@@ -6,30 +6,91 @@
 ***
 ### Detailed Actions 
 ***
-♦ Action : Choose Request
-  * Descriptive
-     * `Input` : คลิกเลือกรายการแจ้งซ่อม 
-     *  `Output` : รายละเอียดของการแจ้งซ่อม  
-  * Technical
-     * `response success` : รายละเอียดของการแจ้งซ่อม
-     * `response fail` : error message "can't get request information"
+♦ Action : Get List Request
+  * GET /
+
+**รูปแบบของ response**
+    
+    [{
+        requestId: String,
+        customer: {
+            id : String,
+            name : String,
+            address : String
+        },
+        company:
+        {
+            id: String,
+            name: String,
+            address: String
+        },
+        status: String,
+        title: String,
+        description: String,
+        bill: [{
+            detail: String,
+            price: Number
+        }]
+    }, ...]
+
+♦ Action : Update Bill
+
+* PUT /:id/bill
+
+**รูปแบบของ response**
+
+    {
+        requestId: String,
+        customer: {
+            id : String,
+            name : String,
+            address : String
+        },
+        company:
+        {
+            id: String,
+            name: String,
+            address: String
+        },
+        status: String,
+        title: String,
+        description: String,
+        bill: [{
+            detail: String,
+            price: Number
+        }]
+    }
+
+♦ Action : Update Status
+
+* PUT /:id/status
+
+**รูปแบบของ response**
+
+    {
+        requestId: String,
+        customer: {
+            id : String,
+            name : String,
+            address : String
+        },
+        company:
+        {
+            id: String,
+            name: String,
+            address: String
+        },
+        status: String,
+        title: String,
+        description: String,
+        bill: [{
+            detail: String,
+            price: Number
+        }]
+    }
+
 ***
-♦ Action : Choose Confirm
-* Descriptive
-     * `Input` : คลิกตกลง 
-     *  `Output` : สถานะว่ารับทำ
-* Technical
-     * `response success` : message "confirm job success"
-     * `response fail` : error message "confirm job failed"
-***
-♦ Action : Choose Contact
-* Descriptive
-     * `Input` : คลิกเลือกดูข้อมูลการติดต่อ 
-     *  `Output` : ข้อมูลการติดต่อ
-* Technical
-     * `response success` : ข้อมูลการติดต่อ
-     * `response fail` : error message "can't get contact information"
-***
+
 —> คลิกเลือกการแจ้งซ่อมจากรายการ
 
 ![](https://lh3.googleusercontent.com/JZjohuc_K5KWzVI8XHm_FjrYxdu6-clRa3UHTB3eLVhxTNW1tYJCWa1XOYvk8xKYCuCGZco_TZshPdzC8XCv0PUMjKoy-oE_Fn_NCEm-46c5tjwKgM3UHSaw3JH7yhoJ9GVu_5dtpMQUP-XXVjVgld1yyM2Zv85lyJSI-CrWyPxP_y3ZhhOK27fif6hA1hy3LkYFnEplgCAsway1FBJWB8HLEAUY88_wHnYZ5lSTR1OuUPhmlPP-7f3Bg8HDC8uwLRyYL1svEj5Guk1EgrIgFI1jqfhxNQe5K4e9n72sj6HmHLlaMSEaHL88YNSx85JUlWTLcYFLypitNi3Lra0PgQUCHNUAcrFqSDaRTjX0nQveBiVfaCKzAF3iarW3jQjRwFE0zlGKpQclBCD-vmD7PFlTd-UCbS3OfFDYUnsPxdGYzSZO-sFcj7KQpm4QvTqQ24mCV7MtgSxtbrsBneA7lj9j6fDhbfiT-k1d2OgqcKgL-PlDZNPwiMVPjyP7OZ8l9vDjiCVcDN7Oo7PEZQot7YpfR6GBZJl3vBaLG6Ypq3bYvO64w6KVVVmGfJvrISf3IH3_gdXo9N1FL5C5iHJEdR8rxy6Yt8S1kZSxhw2fO9VHRWKA5fssxivswMFElsXnPKJr0U609vsfrCCvQlKyNSAE=w1599-h776-no)
