@@ -6,14 +6,6 @@
 ***
 ### Detailed Actions 
 ***
-♦ Action : Choose Category
-  * Descriptive
-     * `Input` : คลิกเลือกหมวดหมู่ 
-     *  `Output` : หน้าเลือกบริษัท
-  * Technical
-     * `response success` : รายชื่อบริษัทในหมวดหมู่ที่เลือก
-     * `response fail` : error message "can't get catagory information"
-***
 ♦ Action : Choose Company
 * Descriptive
      * `Input` : คลิกเลือกบริษัท 
