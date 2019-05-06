@@ -88,11 +88,11 @@
 
 —> กรอกข้อมูลเกี่ยวกับการซ่อม
 
-![](https://www.img.live/images/2019/05/06/30532c.png)
+![](https://www.img.live/images/2019/05/06/367161.png)
 
 —> แสดงสถานะการแจ้งซ่อม
 
-![](https://www.img.live/images/2019/05/06/422438.png)
+![](https://www.img.live/images/2019/05/06/487370.png)
 
 -----------------------------
 <table>
