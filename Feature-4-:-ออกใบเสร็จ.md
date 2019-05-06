@@ -5,13 +5,62 @@
 ### Detailed Actions 
 ช่างทำการกรอกใบเสร็จ ว่ามีรายละเอียดไรต้องใช้บ้าง กรอกรายละเอียด กับราคาลงใบเสร็จ แล้วกดคอนเฟริม
 ***
-♦ Action : Choose confirm
-  * Descriptive
-     * `Input` : text รายละเอียดใบเสร็จ 
-     *  `Output` : รายละเอียดใบเสร็จ
-  * Technical
-     * `response success` : message "create bill success"
-     * `response fail` : error message "create bill failed"
+♦ Action : Update Bill Request
+
+* PUT /:id
+
+**รูปแบบของ response**
+
+    {
+        requestId: String,
+        customer: {
+            id : String,
+            name : String,
+            address : String
+        },
+        company:
+        {
+            id: String,
+            name: String,
+            address: String
+        },
+        status: String,
+        title: String,
+        description: String,
+        bill: [{
+            detail: String,
+            price: Number
+        }]
+    } 
+
+♦ Action : Get Bill Request
+
+* GET /:id
+
+**รูปแบบของ response**
+
+    {
+        requestId: String,
+        customer: {
+            id : String,
+            name : String,
+            address : String
+        },
+        company:
+        {
+            id: String,
+            name: String,
+            address: String
+        },
+        status: String,
+        title: String,
+        description: String,
+        bill: [{
+            detail: String,
+            price: Number
+        }]
+    } 
+
 ***
 
 
