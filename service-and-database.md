@@ -1,4 +1,5 @@
-![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/sevice%20all.jpg)
+![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/%E0%B8%A3%E0%B8%A7%E0%B8%A1.jpg)
+![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/service.jpg)
 # **Database**
 ## เลือก database: mongoDB
 ### เนื่องจากไม่ต้องมีการสร้าง schema ของ database เหมือน relational database ทำให้เก็บข้อมูลได้อย่างอิสระและมีการเปลี่ยนแปลงแก้ไขเพิ่มเติมได้ง่ายกว่าโดยไม่ต้องไปกระทบกับข้อมูลเดิม
