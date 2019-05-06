@@ -1,6 +1,6 @@
 **แจ้งซ่อม**
 
-![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/flow%201.jpg)
+![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/1jpg.jpg)
 ### Description
 ลูกค้าชื่อนายบอย เข้าไปหน้าเว็บ ก็จะมีรายชื่อบริษัทขึ้นมา แล้วก็เลือกบริษัทที่ต้องการ หลังจากเลือกบริษัทที่ต้องการแล้ว ก็กรอกข้อมมูลและปัญหาเพื่อทำการแจ้งซ่อม พอกรอกเสร็จก็กดปุ่มคอนเฟริม 
 ***
