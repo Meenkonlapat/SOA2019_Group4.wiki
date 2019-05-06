@@ -82,15 +82,17 @@
 
 ![](https://www.img.live/images/2019/05/06/162f33.png)
 ``
-—> คลิกเลือกบริษัทที่ต้องการ
+—> บริษัทแสดงรายละเอียด คลิกที่แจ้งซ่อม(Request)
 
-![](https://lh3.googleusercontent.com/bPk3Tg8toHhSRnISpGH0w9fKAcDVxJ1LFHy4y_6jKTQrUz7jeXTjmqY_heVE0csYHgQZGak8cOOU5VLC_AmsgdEkb1zMFTYxcaHdTeMUBsha8BgI3ZNNZoSHsnDHZDB3IkJk2p_Ju4nRrcJI85Yz7BUbWrXqxtAoKhlzYk44Ln2dPdazHzGzH2vIoZz4FkQ1EbQ0oMcTbMI3Nlr8wvRxn3jkF1LpK3fkb4xPkJwlZK8RRnvnxSZKrzJsY7hBpn_YC2k3ktu5X99yXymLc_ecxDbGFmJnm-QJ1s5QYHFAtf3tO3t_1NgkCdeTbHITtgQkPKo-XsmTcGfxn1nABMvgcJkEdbYJ3IR9LCq4CF-hD4tfiQYJUPn9avjDTs4qLEnS5mOsQZam8cMFj_FuJMUoad_b9dd_aiYbXwApnpd09F9BnGBE5_wIK4LZExqEQYjjZX6Mp32sgRDH75MHiD3KpS0hDsvsCAy2S6p1NyDMGtl8ZgCU05Bbgn5jBQIqixD_y3QT5F-jv3uynCGt9OiLx_Y2yJDEViiywIODOKDTdrGyWFOSQ59-ZXt2nsSirEv3GENPNake-UdWMe5A_oIxbfseL4CD3RaYm7cb7foLaUpM0AaezXH17UUpJZxKSAPD0qpZUCpOi7ws5Uw8jHXxq3oAtYTCEUE=w1597-h789-no)
+![](https://www.img.live/images/2019/05/06/25ca77.png)
 
 —> กรอกข้อมูลเกี่ยวกับการซ่อม
 
-![](https://lh3.googleusercontent.com/Hj2EX-_YUjXFQSKGVkt_3s6hSVrRMSRMWJ0J0KQywz-OFxouKT0A0U2f6wlywB0b6LpoissO03kZNBD2LK7ge1o8Aih4NNIVbjnco9UYKeILA5REhameX18ff4gXLK_Oi0gT4wV_5Hfevg8mEOm7VljR5oSbjRF8e1qhrZbVtFgVv6eRWqYEyrBlpG-eTqP8aFGkHmElrGB8mlRfawmxqcgwIG2BzRCmuxrdw7b3FJBOF3j_eCnU7VN8F2tlTHyYYbj6OHV3la9ozcnX7yHgMlYlHNP4UD-fvSBSZ000hqPfL_gk3tLrV5cfgP9fnHMXzY1E3ApGyI5jXDqainO6RXKdc0HOQq6vTwdLohzhVe1QCy3YF4U_oToZebEAL4zVtLhBxxhbDpUMx1tvAY5sgy3_GMpdb1NvlqXpuc3FF8P_ApWYA0jXeZeZes9PjMwVLU_2vSbhY_n9Dk2iqBsSD5H4APxRWR8iDn5-YHXq2Ix9uYd3iWEARr68ba5sAUcb6jR-8136VbYlAu-dC6o3KApHoy_ZqlcKqhktr2G2owKpcD5im6FL_FIALf2fjU0YceCkXFnikrmDAGehYWWkCksVKhZ2ytVBUVvWg0j-BSWv3Cw9lcgI1c9lujB9OCOFHUL7NlPnbJEa1Z4jVvkU3OmC7a3zwmY=w1599-h789-no)
+![](https://www.img.live/images/2019/05/06/30532c.png)
 
-—> คลิก confirm
+—> แสดงสถานะการแจ้งซ่อม
+
+![](https://www.img.live/images/2019/05/06/422438.png)
 
 -----------------------------
 <table>
