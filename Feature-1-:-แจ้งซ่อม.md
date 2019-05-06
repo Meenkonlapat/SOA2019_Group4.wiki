@@ -80,7 +80,7 @@
 
 —> เลือกบริษัทที่ต้องการจะแจ้ง
 
-![]([url=https://www.img.live/image/7H3h3l][img]https://www.img.live/images/2019/05/06/162f33.png[/img][/url])
+![](https://www.img.live/images/2019/05/06/162f33.png)
 ``
 —> คลิกเลือกบริษัทที่ต้องการ
 
