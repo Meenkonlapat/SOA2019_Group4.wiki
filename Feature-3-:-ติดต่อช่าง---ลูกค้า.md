@@ -66,7 +66,7 @@
 
 ![](https://www.img.live/images/2019/05/07/3.png)
 
-—> ลูกค้าได้รับข้อความ
+—> รับ-ส่งข้อความ
 
 ![](https://www.img.live/images/2019/05/07/4.png)
 
