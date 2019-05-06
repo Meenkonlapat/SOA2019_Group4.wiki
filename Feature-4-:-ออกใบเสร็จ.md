@@ -3,6 +3,7 @@
 ![](https://github.com/Meenkonlapat/SOA2019_Group4/blob/master/images/flow%204.jpg)
 
 ### Detailed Actions 
+ช่างทำการกรอกใบเสร็จ ว่ามีรายละเอียดไรต้องใช้บ้าง กรอกรายละเอียด กับราคาลงใบเสร็จ แล้วกดคอนเฟริม
 ***
 ♦ Action : Choose confirm
   * Descriptive
